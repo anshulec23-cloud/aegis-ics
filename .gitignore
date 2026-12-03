@@ -55,3 +55,11 @@ redteam_runtime.json
 
 # Knowledge-graph build artifacts
 graphify-out/
+
+# Local runtime secrets and state (never commit)
+host_identity.key
+redteam_token.txt
+setup_token.txt
+initial_admin_password.txt
+device_keys.json
+aegis_secrets.h
