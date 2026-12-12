@@ -1,0 +1,8 @@
+{
+  "cluster_unmitigated_loss": 1500000.0,
+  "cluster_actual_loss": 550000.0,
+  "cluster_damages_prevented": 950000.0,
+  "cluster_reduction_pct": 63.3,
+  "single_subsystem_prevented": 345000.0,
+  "asset_ceiling": 400000.0
+}

@@ -1,0 +1,32 @@
+{
+  "question": "Does this exported dataset reproduce the Random Forest metrics reported in the paper?",
+  "reported_configuration": "RandomForestClassifier(n_estimators=50, max_depth=12, min_samples_split=4, class_weight='balanced', random_state=42)",
+  "recorded_confusion_matrix": [
+    [
+      1451,
+      53
+    ],
+    [
+      60,
+      1436
+    ]
+  ],
+  "recorded_roc_auc": 0.975516,
+  "retrained_confusion_matrix": [
+    [
+      1451,
+      53
+    ],
+    [
+      60,
+      1436
+    ]
+  ],
+  "retrained_roc_auc": 0.975516,
+  "confusion_matrix_matches": true,
+  "shipped_model_on_disk": {
+    "n_estimators": 75,
+    "max_depth": 16,
+    "note": "The model file shipped in the repository is the hardware-calibrated retrain (75 trees, depth 16, fitted on a 6,756-sample blend that includes 252 live hardware frames), not the 50-tree model whose metrics are reported. The live frames are not present in this repository, so that blend is not reproducible from the code alone."
+  }
+}

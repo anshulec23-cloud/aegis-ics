@@ -1,0 +1,5 @@
+component,mean_ms,median_ms,p95_ms,p99_ms,min_ms,max_ms,n_iterations
+random_forest_reference_ms,18.6708,16.8115,31.7245,34.9805,14.8893,69.23,2000
+random_forest_fastpath_ms,2.1198,2.1066,3.4991,4.2525,1.2263,5.0592,2000
+nspn_ms,0.0289,0.0196,0.0842,0.0977,0.0162,0.3339,2000
+hmac_sha256_ms,0.0024,0.0023,0.0024,0.0025,,,2000

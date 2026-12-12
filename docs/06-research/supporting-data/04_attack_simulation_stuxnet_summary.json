@@ -1,0 +1,12 @@
+{
+  "total_frames": 1000,
+  "attack_frames": 251,
+  "attack_detections": 143,
+  "detection_rate_pct": 56.97,
+  "false_positives_nominal": 14,
+  "false_positive_rate_pct": 1.87,
+  "total_nominal_frames": 749,
+  "first_detection_time_s": 693,
+  "attack_window_start_s": 600,
+  "attack_window_end_s": 850
+}

@@ -58,6 +58,8 @@ docs/
 │   └── DEBUG_REPORT.md               ★ full debug session: 35 findings, reproduced results, fixes
 ├── 08-roadmap/
 │   └── RESTRUCTURE_PLAN.md           ★ phased plan to v3.0: target layout, migration map, timeline
+├── 06-research/supporting-data/       published datasets and experimental records behind the paper
+│   └── MANIFEST.md                   ★ what each file is, how it was produced, and what is not included
 ├── adr/                              architecture decision records (0001–0005 + template)
 └── figures/                          benchmark PNGs (written by tests/generate_graphs.py; path kept stable)
 ```
@@ -69,3 +71,21 @@ docs/
 - ⚠️ marks a behaviour that differs from what the README or older docs claim, or that's a known defect.
 - Finding IDs (S1, F2, R3 …) refer to [DEBUG_REPORT](07-reports/DEBUG_REPORT.md). Task IDs (P1.3 …) refer to [RESTRUCTURE_PLAN](08-roadmap/RESTRUCTURE_PLAN.md).
 - When code changes, update the matching page in the same PR ([contributing](04-development/contributing.md)).
+
+## Supporting data for the paper
+
+`06-research/supporting-data/` holds the datasets and experimental records that back the
+published results: the 15,000-sample Random Forest dataset, the 12,000-sample NSPN dataset,
+the attack-simulation telemetry, the trust-score evolution series, the latency records, the
+financial projection and the recorded model metrics. Regenerate the whole package with:
+
+```
+python tools/export_supporting_data.py
+```
+
+Both datasets are seeded (`random_state=42`) and deterministic. The export verifies itself:
+it retrains the reported Random Forest configuration on the exported rows and checks that the
+confusion matrix and ROC-AUC match the recorded metrics exactly. Read
+[MANIFEST.md](06-research/supporting-data/MANIFEST.md) first — its Section B states what is
+deliberately *not* included and why, and Section C records a discrepancy between the model
+file shipped in this repository and the configuration reported in the paper.
